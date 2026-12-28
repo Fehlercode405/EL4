@@ -1,0 +1,19 @@
+filename = 'sodium-neoforge-0.8.15-mc1.21.1.jar'
+name = 'Sodium'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Sodium 0.8.15 for NeoForge 1.21.1'
+
+[download]
+hash = '68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10139633
+project-id = 394468

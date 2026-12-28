@@ -1,0 +1,26 @@
+filename = 'smart_tooltip_scroll-neoforge-3.0.0-1.21-1.21.1.jar'
+name = 'Smart Tooltip Scroll'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Smart Tooltip Scroll 3.0.0 for NeoForge 1.21-1.21.1'
+
+[download]
+hash = '1577aca99fc1466ea73da75b244ba19845594e36'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10157637
+project-id = 1576147
+
+[[x-prismlauncher-dependencies]]
+addonId = '1576101'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '667299'
+type = 'OPTIONAL'

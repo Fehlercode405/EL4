@@ -1,0 +1,22 @@
+filename = 'shadow-reuse-neoforge-1.21.1-0.4.0.jar'
+name = 'Shadow Reuse'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Shadow Reuse 0.4.0'
+
+[download]
+hash = '410e7104b1542fc8c29b64d25496a0a8d343f724'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10531293
+project-id = 1894986
+
+[[x-prismlauncher-dependencies]]
+addonId = '455508'
+type = 'REQUIRED'

@@ -1,0 +1,22 @@
+filename = 'axonos_keybinds-neoforge-mc1.21.1-0.3.0.jar'
+name = 'AxonOS Keybinds - Fix Key Conflicts & Default Keys'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'axonos_keybinds-neoforge-mc1.21.1-0.3.0.jar'
+
+[download]
+hash = 'a3fa013a5572dd66e2356e57606c160bd2904439'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10581102
+project-id = 1874275
+
+[[x-prismlauncher-dependencies]]
+addonId = '1869432'
+type = 'REQUIRED'

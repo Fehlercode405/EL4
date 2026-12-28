@@ -1,0 +1,18 @@
+{
+  "id": 2,
+  "time": 1798395150976,
+  "module": "keybinds",
+  "author": "",
+  "action": "CHANGED",
+  "subject": "",
+  "icon": "",
+  "count": 16,
+  "undoneAt": 0,
+  "changes": [
+    {
+      "document": "bindings",
+      "before": "{\n  \"key.command\": \"key.keyboard.slash\",\n  \"key.wands.toggle_stair_slab\": \"key.keyboard.period\",\n  \"key.wands.wand_orientation\": \"key.keyboard.x\",\n  \"key.wands.palette_menu\": \"key.keyboard.j\",\n  \"key.wands.area_diagonal_spread\": \"key.keyboard.comma\",\n  \"key.wands.wand_fill_circle\": \"key.keyboard.k\",\n  \"key.wands.clear_wand\": \"key.keyboard.c\",\n  \"key.wands.wand_mode\": \"key.keyboard.v\",\n  \"key.wands.inc_sel_block\": \"key.keyboard.z\",\n  \"key.wands.pin\": \"key.keyboard.o\",\n  \"gui.xaero_new_waypoint\": \"key.keyboard.b\",\n  \"key.immersive_aircraft.boost\": \"key.keyboard.b\",\n  \"key.sophisticatedbackpacks.inventory_interaction\": \"key.keyboard.c\",\n  \"key.kubejs.kubedex\": \"key.keyboard.k\",\n  \"key.kubejsstudio.open\": \"key.keyboard.k\",\n  \"justzoom.keybinds.keybind.open_options\": \"key.keyboard.b\"\n}",
+      "after": "{\n  \"key.command\": \"key.mouse.left\",\n  \"key.wands.toggle_stair_slab\": \"key.keyboard.backslash\",\n  \"key.wands.wand_orientation\": \"key.keyboard.backslash\",\n  \"key.wands.palette_menu\": \"key.keyboard.backslash\",\n  \"key.wands.area_diagonal_spread\": \"key.keyboard.backslash\",\n  \"key.wands.wand_fill_circle\": \"key.keyboard.backslash\",\n  \"key.wands.clear_wand\": \"key.keyboard.backslash\",\n  \"key.wands.wand_mode\": \"key.keyboard.j\",\n  \"key.wands.inc_sel_block\": \"key.keyboard.comma\",\n  \"key.wands.pin\": \"key.keyboard.backslash\",\n  \"gui.xaero_new_waypoint\": \"key.keyboard.equal\",\n  \"key.immersive_aircraft.boost\": \"key.keyboard.left.control\",\n  \"key.sophisticatedbackpacks.inventory_interaction\": \"key.keyboard.unknown\",\n  \"key.kubejs.kubedex\": \"key.keyboard.unknown\",\n  \"key.kubejsstudio.open\": \"key.keyboard.unknown\",\n  \"justzoom.keybinds.keybind.open_options\": \"key.keyboard.unknown\"\n}"
+    }
+  ]
+}

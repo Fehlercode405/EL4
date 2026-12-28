@@ -1,0 +1,22 @@
+filename = 'incendium_translation_fix_1.21.x_1.0.5.jar'
+name = 'Incendium Translation Fix'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'incendium_translation_fix_1.21.x_1.0.5.jar'
+
+[download]
+hash = 'd13190711690f2089318421e46a92d792ceea6b3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7381409
+project-id = 1411989
+
+[[x-prismlauncher-dependencies]]
+addonId = '591388'
+type = 'REQUIRED'

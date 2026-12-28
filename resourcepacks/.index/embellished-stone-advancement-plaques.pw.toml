@@ -1,0 +1,19 @@
+filename = 'EmbellishedStone-1.20.1-1.0.0.zip'
+name = 'Embellished Stone (Advancement Plaques)'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'EmbellishedStone-1.20.1-1.0.0.zip'
+
+[download]
+hash = '7e681fdb997ca95a56e7394977955b2e2624b29e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4827548
+project-id = 503839

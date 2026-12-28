@@ -1,0 +1,239 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "end_2"
+	group: ""
+	icon: {
+		id: "minecraft:end_portal_frame"
+	}
+	id: "6EA362357DC00663"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "252DF3DDC4ABA305"
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:end_stone"
+				}
+				id: "201182E0C542B800"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["252DF3DDC4ABA305"]
+			dependency_requirement: "all_started"
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "38A28A6BCA401D6F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F564DA05E234AE1"
+				type: "random"
+			}]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:dragon_head"
+				}
+				id: "74278AF6C738017C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["38A28A6BCA401D6F"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "534103944AABD09A"
+			shape: "square"
+			tasks: [{
+				advancement: "minecraft:end/find_end_city"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "5FE31259434B7318"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["534103944AABD09A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "738F637AE5C1ECB6"
+			rewards: [
+				{
+					id: "047569971AFD64FE"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E4BB3B46552FE3D"
+					type: "random"
+				}
+			]
+			tasks: [{
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "45D0C7B72B17DD51"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["534103944AABD09A"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "020781DCBCE5AA49"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7CEA822E19DE87DC"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3417E55F937EAE74"
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "4F9D24441EE40604"
+					item: { count: 1, id: "minecraft:shulker_shell" }
+					type: "item"
+				}
+				{
+					extraquests_options: {
+						aggregation: "AUTO"
+						duration: 600L
+						minimum_contribution: 0L
+						reset_damage: 0b
+						reset_death: 1b
+						reset_logout: 0b
+						shared: 0b
+						timer_enabled: 0b
+						timer_start: "FIRST_PROGRESS"
+					}
+					id: "72DC1A2F3C48DD85"
+					item: { count: 1, id: "minecraft:shulker_box" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -9.0d
+		}
+	]
+}

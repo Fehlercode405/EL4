@@ -1,0 +1,19 @@
+filename = 'createdeco-2.2.0.jar'
+name = 'Create Deco'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'createdeco-2.2.0.jar'
+
+[download]
+hash = 'b03b4726b3348bcb2c70e9ef5d0a4661b065d895'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10542122
+project-id = 509285

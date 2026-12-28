@@ -1,0 +1,22 @@
+filename = 'man_of_many_planes-0.2.3+1.21.1-neoforge.jar'
+name = 'Man of Many Planes'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NeoForge 1.21.1] Man of Many Planes - 0.2.3'
+
+[download]
+hash = 'cb431d02a6e2619e6644e8e980cedf1e98400c64'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9116799
+project-id = 984493
+
+[[x-prismlauncher-dependencies]]
+addonId = '666014'
+type = 'REQUIRED'

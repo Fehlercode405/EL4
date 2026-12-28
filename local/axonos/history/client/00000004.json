@@ -1,0 +1,18 @@
+{
+  "id": 4,
+  "time": 1798397822505,
+  "module": "keybinds",
+  "author": "",
+  "action": "CHANGED",
+  "subject": "Ponder",
+  "icon": "",
+  "count": 1,
+  "undoneAt": 0,
+  "changes": [
+    {
+      "document": "bindings",
+      "before": "{\n  \"key.ponder.ponder\": \"key.keyboard.w\"\n}",
+      "after": "{\n  \"key.ponder.ponder\": \"key.keyboard.n\"\n}"
+    }
+  ]
+}

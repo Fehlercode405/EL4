@@ -1,0 +1,71 @@
+{
+	id: "3CE94052801D7DEC"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 4
+			id: "3790414ECFCC1EB2"
+			item: {
+				count: 1
+				id: "minecraft:oak_planks"
+			}
+		}
+		{
+			count: 4
+			id: "539709F0FB9831B8"
+			item: {
+				count: 1
+				id: "minecraft:birch_planks"
+			}
+		}
+		{
+			count: 4
+			id: "6579F5EB023C0F02"
+			item: {
+				count: 1
+				id: "minecraft:spruce_planks"
+			}
+		}
+		{
+			count: 4
+			id: "7DB7E1E4BE719F68"
+			item: {
+				count: 1
+				id: "minecraft:jungle_planks"
+			}
+		}
+		{
+			count: 4
+			id: "2CBB369E1189B19F"
+			item: {
+				count: 1
+				id: "minecraft:acacia_planks"
+			}
+		}
+		{
+			count: 4
+			id: "6946154CDF0B949E"
+			item: {
+				count: 1
+				id: "minecraft:dark_oak_planks"
+			}
+		}
+		{
+			count: 4
+			id: "31DA49716DD3FA32"
+			item: {
+				count: 1
+				id: "minecraft:mangrove_planks"
+			}
+		}
+		{
+			count: 4
+			id: "1F04C0AEDD535761"
+			item: {
+				count: 1
+				id: "minecraft:cherry_planks"
+			}
+		}
+	]
+}

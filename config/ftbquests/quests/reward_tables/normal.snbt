@@ -1,0 +1,7 @@
+{
+	id: "0ACB92383713D0AF"
+	loot_size: 2
+	order_index: 1
+	rewards: [{ id: "7184270F83614A01", item: { count: 1, id: "numismatics:cog" } }]
+	use_title: true
+}

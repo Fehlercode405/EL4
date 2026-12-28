@@ -1,0 +1,69 @@
+{
+	icon: {
+		id: "foundation:winter_present"
+	}
+	id: "285FB7FF11A35EDA"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		string_id: "ingots_speciale"
+	}
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			count: 16
+			id: "7A7B7A48E9C17C4B"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			icon: {
+				id: "create:experience_nugget"
+			}
+			id: "2A84CAF1BEF2EA9C"
+			type: "xp_levels"
+			weight: 2.0f
+			xp_levels: 25
+		}
+		{
+			icon: {
+				id: "create:experience_block"
+			}
+			id: "5CF918926671C4AA"
+			type: "xp_levels"
+			xp_levels: 30
+		}
+		{
+			count: 8
+			id: "3155B7A696954856"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{
+			count: 20
+			id: "136D8C6EB2C559F9"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 2
+			id: "111D0C2ADC7DBD00"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+		}
+	]
+}

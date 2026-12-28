@@ -1,0 +1,18 @@
+{
+  "id": 3,
+  "time": 1798397468394,
+  "module": "keybinds",
+  "author": "",
+  "action": "CHANGED",
+  "subject": "Open Command",
+  "icon": "",
+  "count": 1,
+  "undoneAt": 0,
+  "changes": [
+    {
+      "document": "bindings",
+      "before": "{\n  \"key.command\": \"key.mouse.left\"\n}",
+      "after": "{\n  \"key.command\": \"key.keyboard.unknown\"\n}"
+    }
+  ]
+}

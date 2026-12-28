@@ -1,0 +1,22 @@
+filename = 'mechanicals-1.21.1-1.1.6.jar'
+name = 'Mechanicals Lib'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Mechanicals Lib 1.1.6 for mc1.21.1'
+
+[download]
+hash = '65818a9a904983c39acfd7b2da3fe784bd35e83b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8418818
+project-id = 1253573
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'OPTIONAL'

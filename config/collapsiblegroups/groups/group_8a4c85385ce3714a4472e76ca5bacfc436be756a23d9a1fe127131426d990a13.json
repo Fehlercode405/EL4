@@ -1,0 +1,12 @@
+{
+  "id": "cg_63726166746d696e653a636f6c6f725f76617269616e7473_63726166746d696e653a636f6c6f725f717561726b5f636f6c6f72735f7368696e676c6573_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a636f6c6f725f76617269616e7473_63726166746d696e653a636f6c6f725f717561726b5f636f6c6f72735f7368696e676c6573_copy",
+    "fallback": "Quark Colored Shingles Copy"
+  },
+  "enabled": true,
+  "priority": -1,
+  "filter": {
+    "item_path_contains": "shingles"
+  }
+}

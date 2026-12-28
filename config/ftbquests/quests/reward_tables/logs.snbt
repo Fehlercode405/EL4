@@ -1,0 +1,15 @@
+{
+	id: "329859DD4745DB5C"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "3658B9F11E0B212F", item: { count: 1, id: "minecraft:oak_log" } }
+		{ id: "59A76A9412150F85", item: { count: 1, id: "minecraft:birch_log" } }
+		{ id: "328622554F01116E", item: { count: 1, id: "minecraft:spruce_log" } }
+		{ id: "7DC941258F924956", item: { count: 1, id: "minecraft:jungle_log" } }
+		{ id: "62C521F891BECF00", item: { count: 1, id: "minecraft:acacia_log" } }
+		{ id: "6266FB40E534405F", item: { count: 1, id: "minecraft:dark_oak_log" } }
+		{ id: "0F1FECA7E225D149", item: { count: 1, id: "minecraft:mangrove_log" } }
+		{ id: "659D1D29FF8C6A00", item: { count: 1, id: "minecraft:cherry_log" } }
+	]
+}

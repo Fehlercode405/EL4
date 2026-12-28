@@ -1,0 +1,14 @@
+#Reuse the shadow map between frames.
+enabled = true
+#Redraw shadows once every this many frames. 1 = every frame (no saving), 2 = half the shadow work.
+#Higher values save more, but moving shadows (players, mobs, waving leaves) look choppier.
+# Default: 2
+# Range: 1 ~ 8
+updateInterval = 8
+#Extra degrees around the screen edge to include when drawing shadows, so they are still there when you turn.
+#Turning further than this redraws shadows early.
+# Default: 8.0
+# Range: 1.0 ~ 30.0
+viewMarginDegrees = 8.0
+#Only for the optional tuner (/shadowreuse tune). Effects it must leave alone: sun_rays, water, shadows, reflections, clouds, smooth_edges, or the exact name of a shader setting.
+protectedEffects = []

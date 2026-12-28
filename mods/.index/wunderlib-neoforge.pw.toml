@@ -1,0 +1,19 @@
+filename = 'wunderlib-21.0.12.jar'
+name = 'WunderLib: New Dawn'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'WunderLib-21.0.12 [1.21.1]'
+
+[download]
+hash = 'ad7ce5c8c3c413617376cdbaad3e1dbbb6024fad'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10241551
+project-id = 1422273

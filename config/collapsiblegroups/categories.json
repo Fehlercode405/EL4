@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "custom_categories": {},
+  "source_names": {
+    "craftmine:wood": "Wood",
+    "craftmine:building": "Building",
+    "craftmine:nature": "Nature & Food",
+    "craftmine:storage": "Storage",
+    "craftmine:cards": "Cards & Identity",
+    "craftmine:decor": "Decor",
+    "craftmine:materials": "Materials",
+    "craftmine:equipment": "Equipment",
+    "craftmine:transport": "Transport",
+    "craftmine:color_variants": "Color Variants",
+    "craftmine:copper": "Copper",
+    "craftmine:collections": "Collections & Exploration",
+    "craftmine:quills": "Quills",
+    "craftmine:tomes": "Tomes",
+    "craftmine:schematics": "Schematics",
+    "craftmine:creatures": "Creatures & Spawn Eggs",
+    "craftmine:createdeco": "Create Deco",
+    "craftmine:claims": "Claims & Forceloads",
+    "craftmine:railway_parts": "Railway Parts",
+    "craftmine:camping": "Camping",
+    "craftmine:vinery": "Vinery",
+    "craftmine:beachparty": "Beachparty"
+  },
+  "group_categories": {
+    "cg_63726166746d696e653a636f6c6f725f76617269616e7473_63726166746d696e653a636f6c6f725f717561726b5f636f6c6f72735f7368696e676c6573_copy": null,
+    "1x1_full": null,
+    "1x2_full": null,
+    "2x2_full": null,
+    "1x1_half": null,
+    "1x2_half": null,
+    "2x2_half": null,
+    "trim": null
+  }
+}

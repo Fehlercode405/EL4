@@ -1,0 +1,30 @@
+filename = 'letsdo-candlelight-neoforge-2.1.17.jar'
+name = "[Let's Do] Candlelight - Farm&Charm Compat"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Candlelight - 2.1.17 - NEOFORGE - 1.21.1'
+
+[download]
+hash = 'a390938d8b751e784db3d49f4dfe31441a19c1ab'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10134589
+project-id = 1038117
+
+[[x-prismlauncher-dependencies]]
+addonId = '1038103'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1733606'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

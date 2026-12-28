@@ -1,0 +1,160 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether_2"
+	group: ""
+	icon: {
+		id: "minecraft:crying_obsidian"
+	}
+	id: "0110D8011BD7DB63"
+	images: [ ]
+	order_index: 6
+	quest_links: [{
+		id: "0E1C27672E602416"
+		linked_quest: "27B28A53F0EFE604"
+		x: 0.0d
+		y: -4.0d
+	}]
+	quests: [
+		{
+			dependencies: ["27B28A53F0EFE604"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "63797CC6D4459760"
+			rewards: [
+				{
+					id: "2D57298BF11FA43D"
+					item: {
+						components: {
+							"ftbquests:missing_item": "handcrafted:blaze_trophy"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "1748750FF4A40F0C"
+					item: {
+						components: {
+							"ftbquests:missing_item": "handcrafted:wither_skeleton_trophy"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				advancement: "minecraft:nether/find_fortress"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "2E0D15CFA9367D96"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["27B28A53F0EFE604"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "7C94371FDD9759B8"
+			rewards: [{
+				id: "6CB70AB43957FAD9"
+				item: {
+					count: 1
+					id: "minecraft:music_disc_pigstep"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "minecraft:nether/find_bastion"
+				criterion: ""
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				id: "382F43C90FF509A4"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["63797CC6D4459760"]
+			extraquests_calendar: {
+				active_quests: 3
+				enabled: 0b
+				hide_inactive: 0b
+				pool: ""
+				reset_time: "06:00"
+				timezone: "UTC"
+				weekday: 1
+				weekly: 0b
+			}
+			id: "0E9196B464FCA51A"
+			rewards: [{
+				id: "6F36E30C5AAE5F7D"
+				type: "random"
+			}]
+			tasks: [{
+				entity: "minecraft:wither"
+				extraquests_options: {
+					aggregation: "AUTO"
+					duration: 600L
+					minimum_contribution: 0L
+					reset_damage: 0b
+					reset_death: 1b
+					reset_logout: 0b
+					shared: 0b
+					timer_enabled: 0b
+					timer_start: "FIRST_PROGRESS"
+				}
+				icon: {
+					id: "minecraft:wither_skeleton_skull"
+				}
+				id: "3FFEC068D3F53D63"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+	]
+}

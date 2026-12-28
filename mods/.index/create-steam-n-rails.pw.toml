@@ -1,0 +1,22 @@
+filename = 'Steam_Rails-1.8.2-neoforge-mc1.21.1.jar'
+name = "Create: Steam 'n' Rails"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "Steam 'n' Rails 1.8.2 NeoForge 1.21.1 C6"
+
+[download]
+hash = '42dde165eb6f6539b9ca3eca6060db6912d5db40'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10639270
+project-id = 688231
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

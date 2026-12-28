@@ -1,0 +1,26 @@
+filename = 'remi-neoforge-1.21.1-4.10.0.jar'
+name = 'Reliable EMI (REMI)'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Reliable EMI NeoForge 1.21.1 - 4.10.0'
+
+[download]
+hash = 'c3f48c4cf44c78413356228a15cf1582608a0a76'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10287782
+project-id = 1411826
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '667299'
+type = 'REQUIRED'

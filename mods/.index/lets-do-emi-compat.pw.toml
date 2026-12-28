@@ -1,0 +1,19 @@
+filename = 'emi-letsdo-compat-2.0.3.jar'
+name = "[Let's Do Addon] EMI Compat"
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'emi-letsdo-compat-2.0.3.jar'
+
+[download]
+hash = 'af5780b19d76dafe9febcc83efc36e309870292a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8513077
+project-id = 1063821

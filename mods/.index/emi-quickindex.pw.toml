@@ -1,0 +1,22 @@
+filename = 'emi-quickindex-1.21.1-neoforge-1.0.0.jar'
+name = 'EMI QuickIndex'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'emi-quickindex-1.21.1-neoforge-1.0.0.jar'
+
+[download]
+hash = '30915f7f0af6bebe170b3eaf6cc995db92ea69b9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9104705
+project-id = 1734549
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'REQUIRED'

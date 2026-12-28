@@ -1,0 +1,6 @@
+{
+	id: "21168676346D85E9"
+	loot_size: 1
+	order_index: 13
+	rewards: [{ id: "34E23F667B7DEB77", item: { count: 1, id: "numismatics:crown" } }]
+}

@@ -1,0 +1,22 @@
+filename = 's-lib-neoforge-4.1.2-1.21.1.jar'
+name = 'S-Lib'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'S-Lib 4.1.2 for NeoForge 1.21.1'
+
+[download]
+hash = '7f30a43f1571787851fb8bb5fb9add0870b9dea4'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10587549
+project-id = 1576101
+
+[[x-prismlauncher-dependencies]]
+addonId = '667299'
+type = 'OPTIONAL'

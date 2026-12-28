@@ -1,0 +1,46 @@
+{
+	id: "57CECEF126D8A9EF"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			id: "67C0FE9B5D0C0856"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:xp_pump_upgrade"
+			}
+			weight: 0.10000001f
+		}
+		{
+			count: 5
+			id: "3B4FFB3053C9C4D6"
+			item: {
+				count: 1
+				id: "create:experience_block"
+			}
+		}
+		{
+			count: 12
+			id: "54CAE21F6379EF06"
+			item: {
+				count: 1
+				id: "create:experience_nugget"
+			}
+		}
+		{
+			id: "1E7D5C3C3F049B1D"
+			type: "xp"
+			xp: 100
+		}
+		{
+			id: "553865365823AFC9"
+			type: "xp"
+			xp: 500
+		}
+		{
+			id: "2AF43187D56FD822"
+			type: "xp_levels"
+			xp_levels: 5
+		}
+	]
+}

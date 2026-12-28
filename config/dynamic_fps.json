@@ -1,0 +1,26 @@
+{
+  "idle": {
+    "timeout": 180,
+    "condition": "none"
+  },
+  "battery_tracker": {
+    "enabled": true
+  },
+  "states": {
+    "hovered": {
+      "enable_vsync": true
+    },
+    "unfocused": {
+      "frame_rate_target": 30,
+      "enable_vsync": true,
+      "graphics_state": "reduced"
+    },
+    "invisible": {
+      "graphics_state": "reduced",
+      "run_garbage_collector": true
+    },
+    "abandoned": {
+      "graphics_state": "reduced"
+    }
+  }
+}

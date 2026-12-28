@@ -1,0 +1,19 @@
+filename = 'viscord-neoforge-mc1.21.1-5.2.1.jar'
+name = 'Viscord  - Discord/Fluxer Server to Server'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Viscord 5.2.1 — Minecraft 1.21.1 (NeoForge)'
+
+[download]
+hash = 'd7183a9c4f750e3b3d5b2b5206b27d98e7c1707a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9292338
+project-id = 1388192

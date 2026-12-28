@@ -1,0 +1,22 @@
+filename = 'opacbonusclaims-1.2.0-1.21.1.jar'
+name = 'OPAC Bonus Claims'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'opacbonusclaims-1.2.0-1.21.1.jar'
+
+[download]
+hash = '5c2c5ceb8d5b6df49741fd0bc1f3cf6a2f867718'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7284668
+project-id = 1365663
+
+[[x-prismlauncher-dependencies]]
+addonId = '636608'
+type = 'REQUIRED'

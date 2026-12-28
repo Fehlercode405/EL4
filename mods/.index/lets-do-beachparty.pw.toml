@@ -1,0 +1,34 @@
+filename = 'letsdo-beachparty-neoforge-2.1.7.jar'
+name = "[Let's Do] Beachparty"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Beachparty - 2.1.7 - NEOFORGE - 1.21.1'
+
+[download]
+hash = '6218123d96c9528e165799bc199a99d356b5e711'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10283291
+project-id = 858691
+
+[[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '938917'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1733606'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'

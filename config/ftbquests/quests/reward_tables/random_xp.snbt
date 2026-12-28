@@ -1,0 +1,25 @@
+{
+	id: "6059695E13990834"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "3528F1D70196FE86"
+			type: "xp_levels"
+			weight: 0.3f
+			xp_levels: 3
+		}
+		{
+			icon: {
+				id: "sophisticatedcore:xp_bucket"
+			}
+			id: "29071FE7B576F023"
+			type: "xp_levels"
+			weight: 0.2f
+			xp_levels: 10
+		}
+	]
+}

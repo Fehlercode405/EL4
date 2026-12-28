@@ -1,0 +1,13 @@
+{
+	id: "5D8537DF1B90D7CA"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "1D8847B690C1A791", item: { count: 1, id: "create:cogwheel" } }
+		{ id: "7C9F26083FEB2B8E", item: { count: 1, id: "create:large_cogwheel" } }
+		{ id: "1713F23A7ED1570B", item: { count: 1, id: "createdeco:andesite_sheet" } }
+		{ id: "341818CA8DB5354C", item: { count: 1, id: "createdeco:zinc_sheet" } }
+		{ id: "2A13F65990C0B671", item: { count: 1, id: "create:brass_sheet" } }
+		{ id: "302FADFBAC4417E1", item: { count: 1, id: "create:brass_ingot" } }
+	]
+}

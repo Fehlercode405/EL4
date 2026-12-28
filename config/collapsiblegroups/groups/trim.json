@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "trim",
+  "name": {
+    "translate": "collapsible_groups.group.trim",
+    "fallback": "Trim"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "storagedrawers:trim"
+  }
+}

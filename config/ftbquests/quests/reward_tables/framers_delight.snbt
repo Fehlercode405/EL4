@@ -1,0 +1,14 @@
+{
+	id: "0D536176CD11B8AB"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ id: "6126EFF436B8C85B", item: { count: 1, id: "farmersdelight:apple_pie" } }
+		{ id: "0A1CBAD6A3EB3D8F", item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" } }
+		{ id: "78F8DEF6E911A924", item: { count: 1, id: "farmersdelight:chocolate_pie" } }
+		{ id: "5E3BF8925F644B85", item: { count: 1, id: "farmersdelight:sweet_berry_cookie" } }
+		{ id: "69852AA20F58A05E", item: { count: 1, id: "farmersdelight:honey_cookie" } }
+		{ id: "41FC46C0E23C6FFF", item: { count: 1, id: "farmersdelight:melon_popsicle" } }
+		{ id: "712345F50DE980AD", item: { count: 1, id: "farmersdelight:glow_berry_custard" } }
+	]
+}

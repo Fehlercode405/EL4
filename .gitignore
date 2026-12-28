@@ -1,0 +1,21 @@
+/.cache
+/.github/agents
+/.probe
+/.vscode
+/XaeroWaypoints_BACKUP240807/New World
+/command_history.txt
+/crash-reports
+/downloads
+/emi.json
+/fabricloader.log
+/justzoom_instance_data
+/kubejsstudio
+/logs
+/ponders_watched.json
+/saves/New World
+/screenshots
+/usercache.json
+/usernamecache.json
+/vss/prediction/template-loader/cache
+/vss-lod-presence.dat
+/xaero

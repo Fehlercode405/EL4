@@ -1,0 +1,22 @@
+filename = 'ExtraQuests-2.0.3-1.21.1-NeoForge.jar'
+name = 'ExtraQuests [FTB Quests]'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.0.3'
+
+[download]
+hash = '27c0ba1864aaa87130c20c892a03964b76b1a83d603964dff2f84c2aff423a5ea6cc687b173a5bf887dec7dfac751d78765c4ec00d1457b4bb9e16502c11ce52'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rMvP0ujv/versions/Yle6b9ln/ExtraQuests-2.0.3-1.21.1-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'rMvP0ujv'
+version = 'Yle6b9ln'
+
+[[x-prismlauncher-dependencies]]
+addonId = '2GNqVOLH'
+type = 'REQUIRED'

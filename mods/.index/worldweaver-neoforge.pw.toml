@@ -1,0 +1,22 @@
+filename = 'worldweaver-21.0.37.jar'
+name = 'WorldWeaver: New Dawn'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'WorldWeaver-21.0.37 [1.21.1]'
+
+[download]
+hash = '66d66327379a911099df1ba82ea00438cc221499'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10288674
+project-id = 1422284
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422273'
+type = 'REQUIRED'

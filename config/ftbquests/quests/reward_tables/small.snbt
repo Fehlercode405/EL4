@@ -1,0 +1,6 @@
+{
+	id: "6ACB161F81848426"
+	loot_size: 1
+	order_index: 11
+	rewards: [{ id: "630AAF23F88A7E74", item: { count: 1, id: "numismatics:bevel" } }]
+}

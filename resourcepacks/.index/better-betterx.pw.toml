@@ -1,0 +1,56 @@
+filename = 'BetterBetterX-v1.1-noStone.zip'
+name = 'Better BetterX'
+side = ''
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.19',
+    '1.19.1',
+    '1.19.2',
+    '1.19.3-Snapshot',
+    '1.19.3',
+    '1.19.4-Snapshot',
+    '1.19.4',
+    '1.20-Snapshot',
+    '1.20',
+    '1.20.1',
+    '1.20.2-Snapshot',
+    '1.20.2',
+    '1.20.3-Snapshot',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5-Snapshot',
+    '1.20.5',
+    '1.20.6',
+    '1.21-Snapshot',
+    '1.21',
+    '1.21.1-Snapshot',
+    '1.21.1',
+    '1.21.2-Snapshot',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4-Snapshot',
+    '1.21.4',
+    '1.21.5-Snapshot',
+    '1.21.5'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Better BetterX v1.1 noChests noStone'
+
+[download]
+hash = '995a319ccf7516ef60d14df34a89e123d0414074'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7324081
+project-id = 1170904
+
+[[x-prismlauncher-dependencies]]
+addonId = '311377'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '413596'
+type = 'OPTIONAL'

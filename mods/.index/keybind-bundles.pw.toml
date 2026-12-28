@@ -1,0 +1,19 @@
+filename = 'keybindbundles-1.5.0.jar'
+name = 'KeyBind Bundles'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'KeyBindBundles 1.5.0'
+
+[download]
+hash = 'afa2e96a75ade331588528ddf63983951f788e87'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9425844
+project-id = 1172594

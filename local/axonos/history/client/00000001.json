@@ -1,0 +1,18 @@
+{
+  "id": 1,
+  "time": 1798394808655,
+  "module": "keybinds",
+  "author": "",
+  "action": "CHANGED",
+  "subject": "",
+  "icon": "",
+  "count": 11,
+  "undoneAt": 0,
+  "changes": [
+    {
+      "document": "bindings",
+      "before": "{\n  \"key.socialInteractions\": \"key.keyboard.p\",\n  \"iris.keybind.reload\": \"key.keyboard.r\",\n  \"iris.keybind.toggleShaders\": \"key.keyboard.k\",\n  \"iris.keybind.shaderPackSelection\": \"key.keyboard.o\",\n  \"key.wands.cycle_palette\": \"key.keyboard.n\",\n  \"key.wands.pin\": \"key.keyboard.g\",\n  \"gui.xaero_minimap_settings\": \"key.keyboard.y\",\n  \"gui.xaero_waypoints_key\": \"key.keyboard.u\",\n  \"gui.xaero_enlarge_map\": \"key.keyboard.z\",\n  \"key.immersive_aircraft.free_look\": \"key.keyboard.left.alt\",\n  \"gui.xaero_pac_key_open_party_screen\": \"key.keyboard.g\"\n}",
+      "after": "{\n  \"key.socialInteractions\": \"key.keyboard.unknown\",\n  \"iris.keybind.reload\": \"key.keyboard.unknown\",\n  \"iris.keybind.toggleShaders\": \"key.keyboard.unknown\",\n  \"iris.keybind.shaderPackSelection\": \"key.keyboard.unknown\",\n  \"key.wands.cycle_palette\": \"key.keyboard.backslash\",\n  \"key.wands.pin\": \"key.keyboard.o\",\n  \"gui.xaero_minimap_settings\": \"key.keyboard.unknown\",\n  \"gui.xaero_waypoints_key\": \"key.keyboard.unknown\",\n  \"gui.xaero_enlarge_map\": \"key.keyboard.n\",\n  \"key.immersive_aircraft.free_look\": \"key.keyboard.right.alt\",\n  \"gui.xaero_pac_key_open_party_screen\": \"key.keyboard.apostrophe\"\n}"
+    }
+  ]
+}

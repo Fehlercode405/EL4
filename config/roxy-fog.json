@@ -1,0 +1,7 @@
+{
+  "automatic": true,
+  "start": 192,
+  "weatherRollIn": 25,
+  "terrainEnabled": false,
+  "dimensionDenseFog": false
+}
