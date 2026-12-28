@@ -1,0 +1,41 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "ERROR__405",
+      "uniqueId": "2fb773a4-b48b-46ab-9539-1fa4228635ac"
+    },
+    "time": 1798462541563,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/XKMkHPfUtQ"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ERROR__405",
+      "uniqueId": "2fb773a4-b48b-46ab-9539-1fa4228635ac"
+    },
+    "time": 1798462483481,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "/home/e_405/.local/share/PrismLauncher/instances/25w14craftmine(1)/minecraft/config/spark/profile-2026-12-28_13.54.42.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "ERROR__405",
+      "uniqueId": "2fb773a4-b48b-46ab-9539-1fa4228635ac"
+    },
+    "time": 1798461419439,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/CaaNBHD5Vg"
+    }
+  }
+]
