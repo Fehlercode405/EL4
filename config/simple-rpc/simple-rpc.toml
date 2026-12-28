@@ -8,7 +8,7 @@
 	#Enable/Disable debugging mode. WARNING: MAY CAUSE LOG SPAM!
 	debugging = false
 	#Enable the detection of certain compatible launchers, allowing you to use their name and icon in your config
-	launcherIntegration = false
+	launcherIntegration = true
 	#Allow using local image files, as RPC icons
 	rpcImageServer = false
 	#The URL of the RPC image server that will be used for local images. Restart required when changed
