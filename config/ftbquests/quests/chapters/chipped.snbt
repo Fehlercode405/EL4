@@ -332,8 +332,9 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "3C098853393B676B"
-				type: "checkmark"
+				id: "721C64E5C3978875"
+				item: { count: 1, id: "wands:diamond_wand" }
+				type: "item"
 			}]
 			x: 4.5d
 			y: 0.0d
@@ -456,8 +457,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "449164FB3E4C35E6"
-				item: { components: { "ftbquests:missing_item": "wands:palette" }, count: 1, id: "ftbquests:missing_item" }
+				id: "395558E8CA7147DE"
+				item: { count: 1, id: "wands:palette" }
 				type: "item"
 			}]
 			x: 4.5d

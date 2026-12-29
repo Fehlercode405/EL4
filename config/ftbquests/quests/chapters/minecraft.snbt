@@ -9,7 +9,26 @@
 		id: "minecraft:oak_log"
 	}
 	id: "545F9F00F8968E10"
-	images: [ ]
+	images: [
+		{
+			height: 2.625d
+			id: "455D035C71D1C82D"
+			image: "entity:minecraft:warden"
+			rotation: 0.0d
+			width: 3.3125d
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			height: 4.0d
+			id: "2B9752512BA3B4FB"
+			image: "entity:minecraft:ender_dragon"
+			rotation: 15.0d
+			width: 10.875d
+			x: -9.0d
+			y: -4.0d
+		}
+	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -26,18 +45,12 @@
 				weekly: 0b
 			}
 			id: "05DE72DD68A60883"
-			rewards: [
-				{
-					id: "25A94A24ECC03E8D"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "29048DFB8FCFB26D"
-					type: "choice"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F95D19D09903AF7"
+				table_id: 6942696153344968756L
+				type: "random"
+			}]
 			tasks: [{
 				extraquests_options: {
 					aggregation: "AUTO"
@@ -50,8 +63,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "379771FBCB314F82"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				id: "0BFE5A01476C8629"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -27.5d
@@ -84,7 +97,6 @@
 				}
 			]
 			tasks: [{
-				count: 4L
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
@@ -96,8 +108,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "519AD5AE572AAF35"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				id: "537E1C7FB4CA9468"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -26.0d
@@ -125,8 +137,9 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "032D26D50701B052"
-					type: "choice"
+					id: "44FC86EB49EA2479"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -234,9 +247,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "39F7A92EB0D64B21"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-				only_from_crafting: false
+				id: "59FF4256076901A1"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:swords)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -24.0d
@@ -282,9 +294,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "43A5D3C85DF20B1B"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-				only_from_crafting: false
+				id: "2B34E8731CBE21E2"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:hoes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -22.5d
@@ -329,9 +340,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "6A58A421C46D6FA4"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-				only_from_crafting: false
+				id: "7512DE3E8A6B060E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:shovels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -25.0d
@@ -375,9 +385,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "31F05EBFED2FD49E"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
-				only_from_crafting: false
+				id: "5369F21D18BB7093"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:axes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -23.0d
@@ -460,6 +469,12 @@
 						id: "minecraft:cobblestone"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51C5873334E2ADAC"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			shape: "gear"
@@ -806,11 +821,19 @@
 			}
 			id: "27B28A53F0EFE604"
 			progression_mode: "flexible"
-			rewards: [{
-				id: "4FC4CCB6A5990FF2"
-				type: "xp"
-				xp: 10
-			}]
+			rewards: [
+				{
+					id: "4FC4CCB6A5990FF2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17F650828F84313A"
+					table_id: 777876130791411887L
+					type: "random"
+				}
+			]
 			shape: "octagon"
 			tasks: [{
 				dimension: "minecraft:the_nether"
@@ -843,13 +866,30 @@
 				weekday: 1
 				weekly: 0b
 			}
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
 			id: "035D8D1D349F7BC3"
 			progression_mode: "flexible"
-			rewards: [{
-				id: "5A36F7D5DAD817DA"
-				type: "xp"
-				xp: 10
-			}]
+			rewards: [
+				{
+					id: "5A36F7D5DAD817DA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37D0DBD2E600AF4F"
+					table_id: 6895324128881415876L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6829BC900B20C62F"
+					table_id: 777876130791411887L
+					type: "random"
+				}
+			]
 			shape: "octagon"
 			tasks: [{
 				extraquests_options: {
@@ -864,6 +904,10 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				icon: {
+					components: {
+						"!ftbquests:icon": { }
+						"ftbquests:entity_face": "minecraft:warden"
+					}
 					id: "ftbquests:custom_icon"
 				}
 				id: "4DFB9A81DCE1D4CD"
@@ -1244,7 +1288,11 @@
 					timer_start: "FIRST_PROGRESS"
 				}
 				icon: {
-					id: "minecraft:sculk_shrieker"
+					components: {
+						"!ftbquests:icon": { }
+						"ftbquests:entity_face": "minecraft:warden"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "2A8CF80306155597"
 				type: "kill"
@@ -1303,45 +1351,6 @@
 				weekday: 1
 				weekly: 0b
 			}
-			id: "19B21BCDEC611C29"
-			progression_mode: "flexible"
-			rewards: [{
-				id: "0AF218098B83D557"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5961BA3997E85000"
-				item: { components: { "ftbquests:missing_item": "naturescompass:naturescompass" }, count: 1, id: "ftbquests:missing_item" }
-				only_from_crafting: false
-				type: "item"
-			}]
-			x: -12.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["19B21BCDEC611C29"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
 			id: "331CA30DFDF11D96"
 			progression_mode: "flexible"
 			tasks: [{
@@ -1362,7 +1371,7 @@
 				type: "advancement"
 			}]
 			x: -12.0d
-			y: 2.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5E4266E98A51B285"]
@@ -1424,8 +1433,9 @@
 			id: "7C5BBC3A73049AF0"
 			rewards: [{
 				exclude_from_claim_all: true
-				id: "060021677304C8EB"
-				type: "choice"
+				id: "69B26A3CE1B95478"
+				table_id: 7135374500415401176L
+				type: "random"
 			}]
 			tasks: [{
 				extraquests_options: {
@@ -1439,8 +1449,8 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
-				id: "5D6A9A3BAA90A40C"
-				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				id: "1FB6822A8F2615D5"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:chests)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -24.0d
@@ -1505,7 +1515,7 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
+				consume_items: true
 				extraquests_options: {
 					aggregation: "AUTO"
 					duration: 600L
@@ -1579,14 +1589,24 @@
 				weekly: 0b
 			}
 			id: "2001C60DBF7DF81F"
-			rewards: [{
-				id: "48173ECF9C9332DA"
-				item: {
-					count: 1
-					id: "ftbquests:book"
+			rewards: [
+				{
+					id: "48173ECF9C9332DA"
+					item: {
+						count: 1
+						id: "ftbquests:book"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "02A37119A552FA55"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 1.5d
 			tasks: [{

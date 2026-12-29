@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "pitcher",
+  "name": {
+    "translate": "collapsible_groups.group.pitcher",
+    "fallback": "Pitcher"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:filled_paint_pitchers"
+  }
+}

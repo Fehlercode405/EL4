@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "dashboard",
+  "name": {
+    "translate": "collapsible_groups.group.dashboard",
+    "fallback": "Dashboard"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "loconautics:creative_fold/dashboards"
+  }
+}

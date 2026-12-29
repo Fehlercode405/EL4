@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "4x_window",
+  "name": {
+    "translate": "collapsible_groups.group.4x_window",
+    "fallback": "4x Window"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/four_pane_window"
+  }
+}

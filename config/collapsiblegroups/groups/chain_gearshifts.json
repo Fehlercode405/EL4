@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "chain_gearshifts",
+  "name": {
+    "translate": "collapsible_groups.group.chain_gearshifts",
+    "fallback": "Chain Gearshifts"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:chain_gearshifts"
+  }
+}

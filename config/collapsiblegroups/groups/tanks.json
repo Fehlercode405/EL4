@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "tanks",
+  "name": {
+    "translate": "collapsible_groups.group.tanks",
+    "fallback": "Tanks"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:fluid_tanks"
+  }
+}

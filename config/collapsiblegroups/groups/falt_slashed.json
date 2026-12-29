@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "falt_slashed",
+  "name": {
+    "translate": "collapsible_groups.group.falt_slashed",
+    "fallback": "Falt Slashed"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/flat_slashed"
+  }
+}

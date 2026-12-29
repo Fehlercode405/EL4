@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "stone_pressure_plate",
+  "name": {
+    "translate": "collapsible_groups.group.stone_pressure_plate",
+    "fallback": "Stone Pressure Plate"
+  },
+  "enabled": true,
+  "filter": {
+    "block_tag": "minecraft:stone_pressure_plates"
+  }
+}

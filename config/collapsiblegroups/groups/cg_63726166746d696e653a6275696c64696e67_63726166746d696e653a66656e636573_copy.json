@@ -1,0 +1,33 @@
+{
+  "id": "cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a66656e636573_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a66656e636573_copy",
+    "fallback": "Fences and Gates Copy"
+  },
+  "enabled": true,
+  "priority": -1,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "c:fences"
+      },
+      {
+        "type": "item",
+        "tag": "c:fence_gates"
+      },
+      {
+        "block_tag": "c:fence_gates"
+      },
+      {
+        "block_tag": "c:fences"
+      },
+      {
+        "block_tag": "minecraft:fences"
+      },
+      {
+        "block_tag": "minecraft:fence_gates"
+      }
+    ]
+  }
+}

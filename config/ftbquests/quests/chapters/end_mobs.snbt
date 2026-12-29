@@ -8,7 +8,35 @@
 		id: "minecraft:dragon_head"
 	}
 	id: "69474A57A69AA657"
-	images: [ ]
+	images: [
+		{
+			height: 17.75d
+			id: "79E5C5BAC1200924"
+			image: "entity:minecraft:ender_dragon"
+			rotation: -30.0d
+			width: 26.0d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			height: 2.1875d
+			id: "6DD60AC5BA544A1C"
+			image: "entity:minecraft:shulker"
+			rotation: 0.0d
+			width: 2.625d
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			height: 4.458333333333333d
+			id: "0A415119AD28CF65"
+			image: "entity:minecraft:enderman"
+			rotation: 0.0d
+			width: 4.458333333333333d
+			x: -2.0d
+			y: -7.5d
+		}
+	]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -16,13 +44,13 @@
 			dependencies: ["2B698A2497144772"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
-				reset_time: "06:00"
+				reset_time: "00:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "21D92AEB025A25BC"
 			progression_mode: "flexible"
@@ -39,6 +67,18 @@
 						id: "minecraft:dragon_breath"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31ACE6F1E4993873"
+					table_id: 777876130791411887L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "067B6DC85BA1ED6A"
+					table_id: 2909246190445092570L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -59,13 +99,13 @@
 				value: 1L
 			}]
 			x: 0.0d
-			y: -1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2B698A2497144772"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -88,6 +128,12 @@
 						id: "minecraft:shulker_shell"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CC678DF6946B8F4"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -114,7 +160,7 @@
 			dependencies: ["2B698A2497144772"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -124,14 +170,22 @@
 			}
 			id: "517857CA85325E4A"
 			progression_mode: "flexible"
-			rewards: [{
-				id: "0529A8BC3541B674"
-				item: {
-					count: 1
-					id: "minecraft:ender_pearl"
+			rewards: [
+				{
+					id: "0529A8BC3541B674"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "666F4E8C8ADACE92"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:enderman"
 				extraquests_options: {
@@ -156,13 +210,13 @@
 			dependencies: ["21D92AEB025A25BC"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
-				reset_time: "06:00"
+				reset_time: "00:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "77D0B83305339702"
 			progression_mode: "flexible"
@@ -178,6 +232,14 @@
 					item: {
 						count: 1
 						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+				{
+					id: "092CF6713932521D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -200,19 +262,19 @@
 				value: 5L
 			}]
 			x: 0.0d
-			y: -2.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["77D0B83305339702"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
-				reset_time: "06:00"
+				reset_time: "00:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "238CF5A0D7634BC0"
 			progression_mode: "flexible"
@@ -230,6 +292,12 @@
 						id: "minecraft:dragon_breath"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24E24A36470B3490"
+					table_id: 777876130791411887L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -250,19 +318,19 @@
 				value: 10L
 			}]
 			x: 0.0d
-			y: -4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["238CF5A0D7634BC0"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
-				reset_time: "06:00"
+				reset_time: "00:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "6A5ED5B5FE2B8A2F"
 			progression_mode: "flexible"
@@ -280,6 +348,12 @@
 						id: "minecraft:dragon_breath"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34A3B9E26FAEED3E"
+					table_id: 777876130791411887L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -300,13 +374,13 @@
 				value: 20L
 			}]
 			x: 0.0d
-			y: -5.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6AB46C57D94D112D"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -330,6 +404,12 @@
 						id: "minecraft:shulker_shell"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1065236EF3F64659"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -356,7 +436,7 @@
 			dependencies: ["4A5D31B1994C50C7"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -380,6 +460,12 @@
 						id: "minecraft:shulker_shell"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BCC40D2C13269EE"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -406,7 +492,7 @@
 			dependencies: ["3960734C54AD13CA"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -430,6 +516,12 @@
 						id: "minecraft:shulker_shell"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C4656365BEF4EE1"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -456,7 +548,7 @@
 			dependencies: ["517857CA85325E4A"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -466,15 +558,23 @@
 			}
 			id: "1986FE4BA7289F82"
 			progression_mode: "flexible"
-			rewards: [{
-				count: 2
-				id: "6CA48130C444B7EE"
-				item: {
-					count: 1
-					id: "minecraft:ender_pearl"
+			rewards: [
+				{
+					count: 2
+					id: "6CA48130C444B7EE"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "60A769EC6BD27885"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:enderman"
 				extraquests_options: {
@@ -499,7 +599,7 @@
 			dependencies: ["1986FE4BA7289F82"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -509,15 +609,23 @@
 			}
 			id: "5A5A630E2E6CB0EE"
 			progression_mode: "flexible"
-			rewards: [{
-				count: 3
-				id: "5EDD1E237CB31964"
-				item: {
-					count: 1
-					id: "minecraft:ender_pearl"
+			rewards: [
+				{
+					count: 3
+					id: "5EDD1E237CB31964"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "79208A596860BE08"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:enderman"
 				extraquests_options: {
@@ -542,7 +650,7 @@
 			dependencies: ["5A5A630E2E6CB0EE"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -552,15 +660,23 @@
 			}
 			id: "0EDC3B872CE697B3"
 			progression_mode: "flexible"
-			rewards: [{
-				count: 5
-				id: "681D9ED08D89E184"
-				item: {
-					count: 1
-					id: "minecraft:ender_pearl"
+			rewards: [
+				{
+					count: 5
+					id: "681D9ED08D89E184"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "321354371DA3E387"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:enderman"
 				extraquests_options: {
@@ -593,6 +709,26 @@
 				weekly: 0b
 			}
 			id: "2B698A2497144772"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "77B25CD22531CB7F"
+					table_id: 777876130791411887L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3DAA25B57FC0282D"
+					table_id: 6895324128881415876L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D123E7EE6F7ECC2"
+					table_id: 6942696153344968756L
+					type: "random"
+				}
+			]
 			tasks: [{
 				dimension: "minecraft:the_end"
 				extraquests_options: {
@@ -606,49 +742,14 @@
 					timer_enabled: 0b
 					timer_start: "FIRST_PROGRESS"
 				}
+				icon: {
+					id: "minecraft:ender_eye"
+				}
 				id: "5A846FACA8C01708"
 				type: "dimension"
 			}]
 			x: 0.0d
 			y: 1.0d
-		}
-		{
-			dependencies: ["2B698A2497144772"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "3E2074CA7B2226E4"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "40198E041D7A12BE"
-				type: "random"
-			}]
-			tasks: [{
-				entity: "draconicevolution:draconic_guardian"
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "5F8B535D6EED48C0"
-				type: "kill"
-				value: 1L
-			}]
-			x: 0.0d
-			y: 3.0d
 		}
 	]
 }

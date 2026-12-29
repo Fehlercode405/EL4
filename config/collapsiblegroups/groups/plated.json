@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "plated",
+  "name": {
+    "translate": "collapsible_groups.group.plated",
+    "fallback": "Plated"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/plated"
+  }
+}

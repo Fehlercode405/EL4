@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "vent",
+  "name": {
+    "translate": "collapsible_groups.group.vent",
+    "fallback": "Vent"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/vent"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "table_cloth",
+  "name": {
+    "translate": "collapsible_groups.group.table_cloth",
+    "fallback": "Table cloth"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:dyed_table_cloths"
+  }
+}

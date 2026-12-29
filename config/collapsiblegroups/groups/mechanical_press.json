@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "mechanical_press",
+  "name": {
+    "translate": "collapsible_groups.group.mechanical_press",
+    "fallback": "Mechanical Press"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:presses"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "slashed",
+  "name": {
+    "translate": "collapsible_groups.group.slashed",
+    "fallback": "Slashed"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/slashed"
+  }
+}

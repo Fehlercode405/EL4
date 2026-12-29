@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "valves",
+  "name": {
+    "translate": "collapsible_groups.group.valves",
+    "fallback": "Valves"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:fluid_valves"
+  }
+}

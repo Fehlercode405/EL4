@@ -7,7 +7,62 @@
 		id: "minecraft:piglin_head"
 	}
 	id: "1BCB7D9E2E584483"
-	images: [ ]
+	images: [
+		{
+			height: 9.306099397590362d
+			id: "6C6C12A80ADE7C42"
+			image: "entity:minecraft:wither"
+			rotation: 0.0d
+			width: 10.03125d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			height: 3.4375d
+			id: "56B55B26FAF6D256"
+			image: "entity:minecraft:blaze"
+			rotation: 0.0d
+			width: 2.6875d
+			x: -3.0d
+			y: -7.5d
+		}
+		{
+			height: 2.3125d
+			id: "094F6C8E27F7AFA6"
+			image: "entity:minecraft:hoglin"
+			rotation: 0.0d
+			width: 2.1875d
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			height: 3.8125d
+			id: "531C8183674B58EE"
+			image: "entity:minecraft:piglin"
+			rotation: 0.0d
+			width: 3.9375d
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			height: 4.46875d
+			id: "155EA91D91DFA697"
+			image: "entity:minecraft:wither_skeleton"
+			rotation: 0.0d
+			width: 4.46875d
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			height: 3.7864583333333335d
+			id: "51B5C311FD67B0C4"
+			image: "entity:minecraft:zombified_piglin"
+			rotation: 0.0d
+			width: 3.7864583333333335d
+			x: 3.0d
+			y: -8.0d
+		}
+	]
 	order_index: 10
 	quest_links: [{
 		id: "387447A5275FF9FB"
@@ -20,7 +75,7 @@
 			dependencies: ["27B28A53F0EFE604"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -43,6 +98,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D3C0D91646142BC"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -69,7 +130,7 @@
 			dependencies: ["27B28A53F0EFE604"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -92,6 +153,12 @@
 						id: "minecraft:blaze_rod"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79F144F4911BB6F1"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -118,7 +185,7 @@
 			dependencies: ["27B28A53F0EFE604"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -141,6 +208,12 @@
 						id: "minecraft:bone"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4171FB31C41450D7"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -167,7 +240,7 @@
 			dependencies: ["27B28A53F0EFE604"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -190,6 +263,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "265500D4B9348B6E"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -216,7 +295,7 @@
 			dependencies: ["27B28A53F0EFE604"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -239,6 +318,12 @@
 						id: "minecraft:cooked_porkchop"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40F028D96A706CDB"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -265,7 +350,7 @@
 			dependencies: ["3327AB602053C9C2"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -289,6 +374,12 @@
 						id: "minecraft:blaze_rod"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14DD59DA7FA390BD"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -315,7 +406,7 @@
 			dependencies: ["350DC2EFAAAE8C39"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -339,6 +430,12 @@
 						id: "minecraft:blaze_rod"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50D0FE7D9A91F2E7"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -365,7 +462,7 @@
 			dependencies: ["3C7430A05A2A4489"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -389,6 +486,12 @@
 						id: "minecraft:blaze_rod"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56A20CC1136495BE"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -415,7 +518,7 @@
 			dependencies: ["7D066BD1F3C83227"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -439,6 +542,12 @@
 						id: "minecraft:cooked_porkchop"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BC5B0E403CA41DC"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -465,7 +574,7 @@
 			dependencies: ["0E2E461EE580B3A3"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -489,6 +598,12 @@
 						id: "minecraft:cooked_porkchop"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5026E4F4B0940DB7"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -515,7 +630,7 @@
 			dependencies: ["05F52904BDABBC73"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -539,6 +654,12 @@
 						id: "minecraft:cooked_porkchop"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09CEAE00421D0125"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -565,7 +686,7 @@
 			dependencies: ["2BD2110E7FF86C58"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -589,6 +710,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F2FAF2D35D55A9B"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -615,7 +742,7 @@
 			dependencies: ["1BB716B5472D20AF"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -639,6 +766,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DAAE0AAA4FF489F"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -665,7 +798,7 @@
 			dependencies: ["27BDD56AE737D583"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -689,6 +822,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0591FADB5F5DB0C8"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -715,7 +854,7 @@
 			dependencies: ["35690A45EBABBF79"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -739,6 +878,12 @@
 						id: "minecraft:bone"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C7603A87A001773"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -765,7 +910,7 @@
 			dependencies: ["33F8CA10AC8958D5"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -789,6 +934,12 @@
 						id: "minecraft:bone"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "738DF49FC841D283"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -815,7 +966,7 @@
 			dependencies: ["3B42947A6C010175"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -838,6 +989,12 @@
 						id: "minecraft:wither_skeleton_skull"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7FFFD2589830ED54"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -864,7 +1021,7 @@
 			dependencies: ["686953790C543AD8"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -888,6 +1045,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4525B947809DB320"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -914,7 +1077,7 @@
 			dependencies: ["220D19C624F0FD3B"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -938,6 +1101,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "642E04F30A8CC5E5"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -964,7 +1133,7 @@
 			dependencies: ["3574A366144E6403"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
@@ -988,6 +1157,12 @@
 						id: "minecraft:gold_ingot"
 					}
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "504B266B6CC8BA00"
+					table_id: 7695268712865367078L
+					type: "random"
 				}
 			]
 			tasks: [{
@@ -1014,15 +1189,29 @@
 			dependencies: ["27B28A53F0EFE604"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "429B2CDF9B0362BD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B7E94F78A396E35"
+					table_id: 2909246190445092570L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C5BD7EDE5BDC296"
+					table_id: 777876130791411887L
+					type: "random"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:wither"
 				extraquests_options: {
@@ -1047,15 +1236,21 @@
 			dependencies: ["429B2CDF9B0362BD"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "7067272DF2153CEF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B8F800AE94B4A6E"
+				table_id: 777876130791411887L
+				type: "random"
+			}]
 			tasks: [{
 				entity: "minecraft:wither"
 				extraquests_options: {
@@ -1080,15 +1275,21 @@
 			dependencies: ["7067272DF2153CEF"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "7532111177B16C87"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A90707AC1F8CB2A"
+				table_id: 777876130791411887L
+				type: "random"
+			}]
 			tasks: [{
 				entity: "minecraft:wither"
 				extraquests_options: {
@@ -1113,15 +1314,21 @@
 			dependencies: ["7532111177B16C87"]
 			extraquests_calendar: {
 				active_quests: 3
-				enabled: 0b
+				enabled: 1b
 				hide_inactive: 0b
 				pool: ""
 				reset_time: "06:00"
 				timezone: "UTC"
 				weekday: 1
-				weekly: 0b
+				weekly: 1b
 			}
 			id: "139DFCBC5291BA56"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A3D4E16E55D6A6A"
+				table_id: 777876130791411887L
+				type: "random"
+			}]
 			tasks: [{
 				entity: "minecraft:wither"
 				extraquests_options: {

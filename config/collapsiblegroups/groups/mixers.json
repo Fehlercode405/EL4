@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "mixers",
+  "name": {
+    "translate": "collapsible_groups.group.mixers",
+    "fallback": "Mixers"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:mixers"
+  }
+}

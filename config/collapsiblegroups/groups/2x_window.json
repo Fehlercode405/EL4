@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "2x_window",
+  "name": {
+    "translate": "collapsible_groups.group.2x_window",
+    "fallback": "2x Window"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/two_pane_window"
+  }
+}

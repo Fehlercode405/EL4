@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "mechanical_pumps",
+  "name": {
+    "translate": "collapsible_groups.group.mechanical_pumps",
+    "fallback": "Mechanical Pumps"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:mechanical_pumps"
+  }
+}

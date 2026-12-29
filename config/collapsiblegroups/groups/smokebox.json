@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "smokebox",
+  "name": {
+    "translate": "collapsible_groups.group.smokebox",
+    "fallback": "Smokebox"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "railways:palettes/dye_groups/smokebox"
+      },
+      {
+        "type": "item",
+        "tag": "railways:palettes/dye_groups/brass_wrapped_smokebox"
+      },
+      {
+        "type": "item",
+        "tag": "railways:palettes/dye_groups/copper_wrapped_smokebox"
+      },
+      {
+        "type": "item",
+        "tag": "railways:palettes/dye_groups/iron_wrapped_smokebox"
+      }
+    ]
+  }
+}

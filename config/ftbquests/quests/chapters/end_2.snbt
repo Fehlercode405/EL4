@@ -63,11 +63,20 @@
 				id: "minecraft:dragon_head"
 			}
 			id: "38A28A6BCA401D6F"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "6F564DA05E234AE1"
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "66E9177BABEDE0C3"
+					table_id: 2909246190445092570L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53248E1AC22A82B9"
+					table_id: 6327222061636299247L
+					type: "random"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:ender_dragon"
 				extraquests_options: {
@@ -148,8 +157,8 @@
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
 					id: "7E4BB3B46552FE3D"
+					table_id: 2909246190445092570L
 					type: "random"
 				}
 			]
@@ -188,12 +197,14 @@
 			rewards: [
 				{
 					exclude_from_claim_all: true
-					id: "7CEA822E19DE87DC"
+					id: "0313F394F6F5CDDF"
+					table_id: 6942696153344968756L
 					type: "random"
 				}
 				{
 					exclude_from_claim_all: true
-					id: "3417E55F937EAE74"
+					id: "595A4D00798E60FC"
+					table_id: 6895324128881415876L
 					type: "random"
 				}
 			]

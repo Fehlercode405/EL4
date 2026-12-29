@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "hose_pulley",
+  "name": {
+    "translate": "collapsible_groups.group.hose_pulley",
+    "fallback": "Hose Pulley"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:hose_pulleys"
+  }
+}

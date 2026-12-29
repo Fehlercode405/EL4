@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "handles",
+  "name": {
+    "translate": "collapsible_groups.group.handles",
+    "fallback": "Handles"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "simulated:handle_variants"
+  }
+}

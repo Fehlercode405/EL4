@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "1x_window",
+  "name": {
+    "translate": "collapsible_groups.group.1x_window",
+    "fallback": "1x Window"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/single_pane_window"
+  }
+}

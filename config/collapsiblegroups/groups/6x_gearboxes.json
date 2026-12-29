@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "6x_gearboxes",
+  "name": {
+    "translate": "collapsible_groups.group.6x_gearboxes",
+    "fallback": "6x Gearboxes"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:configurable_gearboxes"
+  }
+}

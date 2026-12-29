@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "buffer",
+  "name": {
+    "translate": "collapsible_groups.group.buffer",
+    "fallback": "Buffer"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "loconautics:creative_fold/buffers"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "ploghs",
+  "name": {
+    "translate": "collapsible_groups.group.ploghs",
+    "fallback": "Ploghs"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:ploughs"
+  }
+}

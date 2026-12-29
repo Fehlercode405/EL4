@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "chain_drives",
+  "name": {
+    "translate": "collapsible_groups.group.chain_drives",
+    "fallback": "Chain Drives"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:chain_drives"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "headstock",
+  "name": {
+    "translate": "collapsible_groups.group.headstock",
+    "fallback": "Headstock"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "railways:copycat_headstocks"
+      },
+      {
+        "type": "item",
+        "tag": "railways:wooden_headstocks"
+      }
+    ]
+  }
+}

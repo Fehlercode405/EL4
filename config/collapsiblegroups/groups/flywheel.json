@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "flywheel",
+  "name": {
+    "translate": "collapsible_groups.group.flywheel",
+    "fallback": "Flywheel"
+  },
+  "enabled": true,
+  "filter": {
+    "block_tag": "railways:palettes/dye_groups/flywheel"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "boiler",
+  "name": {
+    "translate": "collapsible_groups.group.boiler",
+    "fallback": "Boiler"
+  },
+  "enabled": true,
+  "filter": {
+    "block_tag": "railways:locometal_boilers"
+  }
+}

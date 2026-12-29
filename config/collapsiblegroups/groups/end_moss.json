@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "end_moss",
+  "name": {
+    "translate": "collapsible_groups.group.end_moss",
+    "fallback": "End Moss"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "betterend:end_moss"
+      },
+      {
+        "type": "item",
+        "id": "betterend:cave_moss"
+      },
+      {
+        "type": "item",
+        "id": "betterend:crystal_moss"
+      },
+      {
+        "type": "item",
+        "id": "betterend:pink_moss"
+      },
+      {
+        "type": "item",
+        "id": "betterend:amber_moss"
+      },
+      {
+        "type": "item",
+        "id": "betterend:jungle_moss"
+      },
+      {
+        "type": "item",
+        "id": "betterend:cave_moss_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:end_moss_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:crystal_moss_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:pink_moss_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:amber_moss_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:jungle_moss_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:mossy_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "betterend:mossy_dragon_bone"
+      },
+      {
+        "type": "item",
+        "id": "betterend:chorus_nylium"
+      },
+      {
+        "type": "item",
+        "id": "betterend:chorus_nylium_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:pallidium_tiny"
+      },
+      {
+        "type": "item",
+        "id": "betterend:shadow_grass"
+      },
+      {
+        "type": "item",
+        "id": "betterend:end_mycelium"
+      },
+      {
+        "type": "item",
+        "id": "betterend:sangnum"
+      },
+      {
+        "type": "item",
+        "id": "betterend:rutiscus"
+      },
+      {
+        "type": "item",
+        "id": "betterend:pallidium_heavy"
+      },
+      {
+        "type": "item",
+        "id": "betterend:pallidium_full"
+      },
+      {
+        "type": "item",
+        "id": "betterend:pallidium_thin"
+      },
+      {
+        "type": "item",
+        "id": "betterend:end_mycelium_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:shadow_grass_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:sangnum_path"
+      },
+      {
+        "type": "item",
+        "id": "betterend:rutiscus_path"
+      }
+    ]
+  }
+}

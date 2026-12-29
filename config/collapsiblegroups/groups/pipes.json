@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "pipes",
+  "name": {
+    "translate": "collapsible_groups.group.pipes",
+    "fallback": "Pipes"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:fluid_pipes"
+  }
+}

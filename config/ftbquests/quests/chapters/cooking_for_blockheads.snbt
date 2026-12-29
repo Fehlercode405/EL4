@@ -4,7 +4,7 @@
 	filename: "cooking_for_blockheads"
 	group: "4EB26705BDA45296"
 	icon: {
-		id: "ftbquests:custom_icon"
+		id: "farmersdelight:cooking_pot"
 	}
 	id: "50688314B5DF6BBD"
 	images: [ ]

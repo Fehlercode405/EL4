@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "iron_wrapped",
+  "name": {
+    "translate": "collapsible_groups.group.iron_wrapped",
+    "fallback": "Iron wrapped"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/iron_wrapped_slashed"
+  }
+}

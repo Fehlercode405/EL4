@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "pedestal",
+  "name": {
+    "translate": "collapsible_groups.group.pedestal",
+    "fallback": "Pedestal"
+  },
+  "enabled": true,
+  "filter": {
+    "block_tag": "betterend:pedestal"
+  }
+}

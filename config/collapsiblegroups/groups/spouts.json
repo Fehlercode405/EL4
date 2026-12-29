@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "spouts",
+  "name": {
+    "translate": "collapsible_groups.group.spouts",
+    "fallback": "Spouts"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:spouts"
+  }
+}

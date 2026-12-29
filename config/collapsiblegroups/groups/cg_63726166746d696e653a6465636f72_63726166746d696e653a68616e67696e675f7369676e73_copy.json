@@ -1,0 +1,19 @@
+{
+  "id": "cg_63726166746d696e653a6465636f72_63726166746d696e653a68616e67696e675f7369676e73_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a6465636f72_63726166746d696e653a68616e67696e675f7369676e73_copy",
+    "fallback": "Hanging Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "minecraft:hanging_signs"
+      },
+      {
+        "block_tag": "minecraft:all_hanging_signs"
+      }
+    ]
+  }
+}

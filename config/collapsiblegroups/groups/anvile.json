@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "anvile",
+  "name": {
+    "translate": "collapsible_groups.group.anvile",
+    "fallback": "Anvile"
+  },
+  "enabled": true,
+  "filter": {
+    "block_tag": "minecraft:anvil"
+  }
+}

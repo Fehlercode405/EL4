@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "item_drains",
+  "name": {
+    "translate": "collapsible_groups.group.item_drains",
+    "fallback": "Item Drains"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:item_drains"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "analog_controller",
+  "name": {
+    "translate": "collapsible_groups.group.analog_controller",
+    "fallback": "Analog Controller"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "loconautics:creative_fold/analog_controllers"
+  }
+}

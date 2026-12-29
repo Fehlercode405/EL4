@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "pillar",
+  "name": {
+    "translate": "collapsible_groups.group.pillar",
+    "fallback": "Pillar"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/pillar"
+  }
+}

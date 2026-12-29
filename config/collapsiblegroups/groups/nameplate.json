@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "nameplate",
+  "name": {
+    "translate": "collapsible_groups.group.nameplate",
+    "fallback": "Nameplate"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "simulated:nameplate_items"
+  }
+}

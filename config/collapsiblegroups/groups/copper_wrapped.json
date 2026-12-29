@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "copper_wrapped",
+  "name": {
+    "translate": "collapsible_groups.group.copper_wrapped",
+    "fallback": "Copper wrapped"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/copper_wrapped_slashed"
+  }
+}

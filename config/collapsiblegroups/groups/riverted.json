@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "riverted",
+  "name": {
+    "translate": "collapsible_groups.group.riverted",
+    "fallback": "Riverted"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/riveted"
+  }
+}

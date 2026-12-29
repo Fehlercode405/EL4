@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "falt_riverted",
+  "name": {
+    "translate": "collapsible_groups.group.falt_riverted",
+    "fallback": "Falt riverted"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/flat_riveted"
+  }
+}

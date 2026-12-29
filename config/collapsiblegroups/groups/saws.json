@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "saws",
+  "name": {
+    "translate": "collapsible_groups.group.saws",
+    "fallback": "Saws"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:saws"
+  }
+}

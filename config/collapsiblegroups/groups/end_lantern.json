@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "end_lantern",
+  "name": {
+    "translate": "collapsible_groups.group.end_lantern",
+    "fallback": "End Lantern"
+  },
+  "enabled": true,
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "namespace": "betterend"
+      },
+      {
+        "item_path_contains": "lantern"
+      },
+      {
+        "not": {
+          "any": [
+            {
+              "type": "item",
+              "id": "betterend:blue_vine_lantern"
+            },
+            {
+              "type": "item",
+              "id": "betterend:amaranita_lantern"
+            },
+            {
+              "type": "item",
+              "id": "betterend:filalux_lantern"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

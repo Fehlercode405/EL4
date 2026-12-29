@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "shafts",
+  "name": {
+    "translate": "collapsible_groups.group.shafts",
+    "fallback": "Shafts"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:shafts"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "whistles",
+  "name": {
+    "translate": "collapsible_groups.group.whistles",
+    "fallback": "Whistles"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:steam_whistles"
+  }
+}

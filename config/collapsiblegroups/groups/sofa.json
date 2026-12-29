@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "sofa",
+  "name": {
+    "translate": "collapsible_groups.group.sofa",
+    "fallback": "Sofa"
+  },
+  "enabled": true,
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "namespace": "furniture"
+      },
+      {
+        "item_path_contains": "sofa"
+      }
+    ]
+  }
+}

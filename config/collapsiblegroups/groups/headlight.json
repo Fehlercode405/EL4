@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "headlight",
+  "name": {
+    "translate": "collapsible_groups.group.headlight",
+    "fallback": "Headlight"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "loconautics:creative_fold/headlights/big"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:creative_fold/headlights/double"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:creative_fold/headlights/medium"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:creative_fold/headlights/small"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "furnace",
+  "name": {
+    "translate": "collapsible_groups.group.furnace",
+    "fallback": "Furnace"
+  },
+  "enabled": true,
+  "filter": {
+    "block_tag": "c:player_workstations/furnaces"
+  }
+}

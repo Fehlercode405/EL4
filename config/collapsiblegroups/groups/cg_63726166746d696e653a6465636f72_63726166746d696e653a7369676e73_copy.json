@@ -1,0 +1,20 @@
+{
+  "id": "cg_63726166746d696e653a6465636f72_63726166746d696e653a7369676e73_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a6465636f72_63726166746d696e653a7369676e73_copy",
+    "fallback": "Signs"
+  },
+  "enabled": true,
+  "priority": -1,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "minecraft:signs"
+      },
+      {
+        "block_tag": "minecraft:signs"
+      }
+    ]
+  }
+}

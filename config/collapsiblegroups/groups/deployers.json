@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "deployers",
+  "name": {
+    "translate": "collapsible_groups.group.deployers",
+    "fallback": "Deployers"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:deployers"
+  }
+}

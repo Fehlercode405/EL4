@@ -1,0 +1,24 @@
+{
+  "id": "cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a6c616464657273_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a6c616464657273_copy",
+    "fallback": "Ladders Copy"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "c:ladders"
+      },
+      {
+        "type": "item",
+        "tag": "railways:palettes/dye_groups/end_ladder"
+      },
+      {
+        "type": "item",
+        "tag": "railways:palettes/dye_groups/rung_ladder"
+      }
+    ]
+  }
+}

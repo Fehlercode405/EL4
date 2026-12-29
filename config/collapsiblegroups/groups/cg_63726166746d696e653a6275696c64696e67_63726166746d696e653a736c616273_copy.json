@@ -1,0 +1,19 @@
+{
+  "id": "cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a736c616273_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a736c616273_copy",
+    "fallback": "Slabs Copy"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "minecraft:slabs"
+      },
+      {
+        "block_tag": "minecraft:slabs"
+      }
+    ]
+  }
+}

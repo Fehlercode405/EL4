@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "train_track",
+  "name": {
+    "translate": "collapsible_groups.group.train_track",
+    "fallback": "Train Track"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:tracks"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "smart_pipes",
+  "name": {
+    "translate": "collapsible_groups.group.smart_pipes",
+    "fallback": "Smart Pipes"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:smart_fluid_pipes"
+  }
+}

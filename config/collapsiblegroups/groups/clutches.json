@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "clutches",
+  "name": {
+    "translate": "collapsible_groups.group.clutches",
+    "fallback": "Clutches"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:clutches"
+  }
+}

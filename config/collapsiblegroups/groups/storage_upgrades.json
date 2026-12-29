@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "storage_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.storage_upgrades",
+    "fallback": "Storage Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "namespace": "storagedrawers"
+      },
+      {
+        "item_path_contains": "upgrade"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "hat",
+  "name": {
+    "translate": "collapsible_groups.group.hat",
+    "fallback": "Hat"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "loconautics:creative_fold/conductors_hats"
+  }
+}

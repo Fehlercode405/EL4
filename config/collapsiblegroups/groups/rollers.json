@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "rollers",
+  "name": {
+    "translate": "collapsible_groups.group.rollers",
+    "fallback": "Rollers"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:rollers"
+  }
+}

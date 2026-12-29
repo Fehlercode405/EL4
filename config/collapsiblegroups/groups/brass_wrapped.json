@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "brass_wrapped",
+  "name": {
+    "translate": "collapsible_groups.group.brass_wrapped",
+    "fallback": "Brass Wrapped"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/brass_wrapped_slashed"
+  }
+}

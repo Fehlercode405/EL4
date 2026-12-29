@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "chairs",
+  "name": {
+    "translate": "collapsible_groups.group.chairs",
+    "fallback": "Chairs"
+  },
+  "enabled": true,
+  "filter": {
+    "all": [
+      {
+        "item_path_contains": "chair"
+      },
+      {
+        "any": [
+          {
+            "type": "item",
+            "namespace": "candlelight"
+          },
+          {
+            "type": "item",
+            "namespace": "furniture"
+          }
+        ]
+      }
+    ]
+  }
+}

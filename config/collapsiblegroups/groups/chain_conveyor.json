@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "chain_conveyor",
+  "name": {
+    "translate": "collapsible_groups.group.chain_conveyor",
+    "fallback": "Chain Conveyor"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:chain_conveyors"
+  }
+}

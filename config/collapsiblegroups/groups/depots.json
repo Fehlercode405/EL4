@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "depots",
+  "name": {
+    "translate": "collapsible_groups.group.depots",
+    "fallback": "Depots"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:depots"
+  }
+}

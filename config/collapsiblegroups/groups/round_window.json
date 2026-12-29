@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "round_window",
+  "name": {
+    "translate": "collapsible_groups.group.round_window",
+    "fallback": "Round Window"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "railways:palettes/dye_groups/round_pane_window"
+  }
+}

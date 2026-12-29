@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "package",
+  "name": {
+    "translate": "collapsible_groups.group.package",
+    "fallback": "Package"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:packages"
+  }
+}

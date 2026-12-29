@@ -1,0 +1,18 @@
+{
+  "id": 5,
+  "time": 1798486859631,
+  "module": "keybinds",
+  "author": "",
+  "action": "CHANGED",
+  "subject": "",
+  "icon": "",
+  "count": 8,
+  "undoneAt": 0,
+  "changes": [
+    {
+      "document": "bindings",
+      "before": "{\n  \"key.wands.wand_fill_circle\": \"key.keyboard.backslash\",\n  \"key.wands.palette_menu\": \"key.keyboard.backslash\",\n  \"key.wands.cycle_palette\": \"key.keyboard.backslash\",\n  \"key.wands.toggle_stair_slab\": \"key.keyboard.backslash\",\n  \"key.wands.pin\": \"key.keyboard.backslash\",\n  \"key.wands.area_diagonal_spread\": \"key.keyboard.backslash\",\n  \"key.wands.wand_orientation\": \"key.keyboard.backslash\",\n  \"key.wands.clear_wand\": \"key.keyboard.backslash\"\n}",
+      "after": "{\n  \"key.wands.wand_fill_circle\": \"key.keyboard.unknown\",\n  \"key.wands.palette_menu\": \"key.keyboard.unknown\",\n  \"key.wands.cycle_palette\": \"key.keyboard.unknown\",\n  \"key.wands.toggle_stair_slab\": \"key.keyboard.unknown\",\n  \"key.wands.pin\": \"key.keyboard.unknown\",\n  \"key.wands.area_diagonal_spread\": \"key.keyboard.unknown\",\n  \"key.wands.wand_orientation\": \"key.keyboard.unknown\",\n  \"key.wands.clear_wand\": \"key.keyboard.unknown\"\n}"
+    }
+  ]
+}

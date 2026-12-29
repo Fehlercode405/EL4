@@ -1,0 +1,9 @@
+{
+  "players": {
+    "2fb773a4-b48b-46ab-9539-1fa4228635ac": {
+      "filterServerSystemMessages": false,
+      "filterServerMessages": false,
+      "filterEvents": false
+    }
+  }
+}

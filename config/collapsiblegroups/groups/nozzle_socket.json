@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "nozzle_socket",
+  "name": {
+    "translate": "collapsible_groups.group.nozzle_socket",
+    "fallback": "Nozzle Socket"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "loconautics:creative_fold/nozzle_sockets"
+  }
+}

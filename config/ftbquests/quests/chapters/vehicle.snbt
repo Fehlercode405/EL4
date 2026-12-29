@@ -35,6 +35,25 @@
 			x: -4.0d
 			y: 2.0d
 		}
+		{
+			height: 9.54580524888145d
+			id: "7433B22A8A96C11D"
+			image: "entity:man_of_many_planes:scarlet_biplane"
+			rotation: 0.0d
+			width: 9.54580524888145d
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 10.25d
+			id: "1FB5C54CEB9B7436"
+			image: "entity:man_of_many_planes:economy_plane"
+			rotation: 0.0d
+			width: 10.25d
+			x: 3.5d
+			y: -6.0d
+		}
 	]
 	order_index: 1
 	quest_links: [ ]

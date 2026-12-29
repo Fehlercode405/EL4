@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "conductor_goggles",
+  "name": {
+    "translate": "collapsible_groups.group.conductor_goggles",
+    "fallback": "Conductor Goggles"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "loconautics:creative_fold/conductors_goggles"
+  }
+}

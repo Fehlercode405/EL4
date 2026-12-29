@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "fans",
+  "name": {
+    "translate": "collapsible_groups.group.fans",
+    "fallback": "Fans"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:encased_fans"
+  }
+}

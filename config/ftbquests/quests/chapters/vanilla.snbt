@@ -4,7 +4,7 @@
 	filename: "vanilla"
 	group: "4EB26705BDA45296"
 	icon: {
-		id: "ftbquests:custom_icon"
+		id: "minecraft:bread"
 	}
 	id: "20A518EA5D88DCD1"
 	images: [ ]

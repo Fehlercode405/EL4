@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "auto_clutch",
+  "name": {
+    "translate": "collapsible_groups.group.auto_clutch",
+    "fallback": "Auto Clutch"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:auto_clutches"
+  }
+}

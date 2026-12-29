@@ -1,0 +1,20 @@
+{
+  "id": "cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a737461697273_copy",
+  "name": {
+    "translate": "collapsible_groups.group.cg_63726166746d696e653a6275696c64696e67_63726166746d696e653a737461697273_copy",
+    "fallback": "Stairs Copy"
+  },
+  "enabled": true,
+  "priority": -1,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "minecraft:stairs"
+      },
+      {
+        "block_tag": "minecraft:stairs"
+      }
+    ]
+  }
+}

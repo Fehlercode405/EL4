@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "steam_engine",
+  "name": {
+    "translate": "collapsible_groups.group.steam_engine",
+    "fallback": "Steam Engine"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:steam_engines"
+  }
+}

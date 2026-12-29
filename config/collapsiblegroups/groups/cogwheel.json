@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "cogwheel",
+  "name": {
+    "translate": "collapsible_groups.group.cogwheel",
+    "fallback": "Cogwheel"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:cogwheels"
+  }
+}

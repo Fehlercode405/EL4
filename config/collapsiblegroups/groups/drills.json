@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "drills",
+  "name": {
+    "translate": "collapsible_groups.group.drills",
+    "fallback": "Drills"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:drills"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "harvesters",
+  "name": {
+    "translate": "collapsible_groups.group.harvesters",
+    "fallback": "Harvesters"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:harvesters"
+  }
+}

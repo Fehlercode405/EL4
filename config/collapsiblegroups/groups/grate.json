@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "grate",
+  "name": {
+    "translate": "collapsible_groups.group.grate",
+    "fallback": "Grate"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "loconautics:grates/brace"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/frame"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/grille"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/lattice"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/mesh"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/net"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/plain"
+      },
+      {
+        "type": "item",
+        "tag": "loconautics:grates/scaffold"
+      }
+    ]
+  }
+}

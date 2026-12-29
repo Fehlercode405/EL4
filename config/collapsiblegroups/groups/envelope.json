@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "envelope",
+  "name": {
+    "translate": "collapsible_groups.group.envelope",
+    "fallback": "Envelope"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "aeronautics:envelope"
+  }
+}

@@ -1,5 +1,5 @@
 {
-	autofocus_id: "27E206948965351D"
+	autofocus_id: "032F76A1238E0BBB"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "bruh"
@@ -8,15 +8,26 @@
 		id: "create:mechanical_arm"
 	}
 	id: "547D8D23D3A6A883"
-	images: [{
-		height: 5.0d
-		id: "452133F5C27B7B0A"
-		image: "create:block/andesite_casing"
-		rotation: 0.0d
-		width: 5.0d
-		x: -32.5d
-		y: -2.5d
-	}]
+	images: [
+		{
+			height: 5.0d
+			id: "452133F5C27B7B0A"
+			image: "create:block/andesite_casing"
+			rotation: 0.0d
+			width: 5.0d
+			x: -32.5d
+			y: -2.5d
+		}
+		{
+			height: 2.875d
+			id: "6B5AC20B6218B8D3"
+			image: "entity:minecraft:blaze"
+			rotation: 0.0d
+			width: 2.3125d
+			x: -25.0d
+			y: 5.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -33,17 +44,20 @@
 				weekly: 0b
 			}
 			id: "4EB4838CCED125E2"
-			rewards: [{
-				id: "60C49E1E1A1980BD"
-				item: {
-					components: {
-						"ftbquests:missing_item": "create_compressed:iron_sheet_block"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "28F6368BCC4B2CF7"
+					table_id: 6895324128881415876L
+					type: "random"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "46F8182B25654744"
+					table_id: 6327222061636299247L
+					type: "random"
+				}
+			]
 			shape: "circle"
 			size: 1.5d
 			tasks: [{
@@ -1230,6 +1244,12 @@
 					}
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5F86209C06D0E140"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
 			]
 			shape: "circle"
 			tasks: [{
@@ -1392,15 +1412,23 @@
 				weekly: 0b
 			}
 			id: "5971EEEDACF7F8F6"
-			rewards: [{
-				count: 8
-				id: "2895D9A1B9ECCDFF"
-				item: {
-					count: 1
-					id: "minecraft:iron_ore"
+			rewards: [
+				{
+					count: 8
+					id: "2895D9A1B9ECCDFF"
+					item: {
+						count: 1
+						id: "minecraft:iron_ore"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "0D2C67F1FAA9534A"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			shape: "gear"
 			size: 1.0d
 			tasks: [{
@@ -1825,12 +1853,20 @@
 				weekly: 0b
 			}
 			id: "714F8265F43B7EB0"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3B1973C1090AE032"
-				table_id: 6327222061636299247L
-				type: "random"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B1973C1090AE032"
+					table_id: 6327222061636299247L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2046E289A05309BB"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			shape: "circle"
 			size: 1.75d
 			tasks: [{
@@ -2556,6 +2592,18 @@
 					table_id: 6327222061636299247L
 					type: "random"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "710D477DBBEF3200"
+					table_id: 6895324128881415876L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0680E52278D219D7"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
 			]
 			shape: "gear"
 			size: 1.35d
@@ -2689,6 +2737,12 @@
 					exclude_from_claim_all: true
 					id: "642929861D3B75A3"
 					table_id: 6895324128881415876L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5290C10428F8AAE9"
+					table_id: 6327222061636299247L
 					type: "random"
 				}
 			]
@@ -2853,15 +2907,23 @@
 				weekly: 0b
 			}
 			id: "514C4EBE77DC871B"
-			rewards: [{
-				count: 4
-				id: "019BECCA78C791FF"
-				item: {
-					count: 1
-					id: "create:brass_casing"
+			rewards: [
+				{
+					count: 4
+					id: "019BECCA78C791FF"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "2921ECF2E5F34D04"
+					table_id: 7695268712865367078L
+					type: "random"
+				}
+			]
 			shape: "gear"
 			size: 1.35d
 			tasks: [{
@@ -3443,93 +3505,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["7D3D82498C3B327F"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "23EF98480984F6DE"
-			rewards: [{
-				id: "24E0D78931CDDC3E"
-				item: {
-					count: 1
-					id: "create:copper_casing"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "24F2EA75806EE45A"
-				item: { components: { "ftbquests:missing_item": "create_enchantment_industry:disenchanter" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -39.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7D3D82498C3B327F"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "70529DE17C4E2F5A"
-			rewards: [
-				{
-					id: "0FF0D62BD93BC050"
-					item: {
-						count: 1
-						id: "minecraft:paper"
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "6D0C786F2C748A1C"
-					type: "random"
-				}
-			]
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "15200420E9F6106F"
-				item: { components: { "ftbquests:missing_item": "create_enchantment_industry:printer" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -40.5d
-			y: 0.0d
-		}
-		{
 			dependencies: ["032F76A1238E0BBB"]
 			extraquests_calendar: {
 				active_quests: 3
@@ -3569,39 +3544,6 @@
 			}]
 			x: -30.5d
 			y: 4.0d
-		}
-		{
-			dependencies: ["70529DE17C4E2F5A"]
-			extraquests_calendar: {
-				active_quests: 3
-				enabled: 0b
-				hide_inactive: 0b
-				pool: ""
-				reset_time: "06:00"
-				timezone: "UTC"
-				weekday: 1
-				weekly: 0b
-			}
-			id: "26BB6886D34DAAAC"
-			shape: "square"
-			tasks: [{
-				extraquests_options: {
-					aggregation: "AUTO"
-					duration: 600L
-					minimum_contribution: 0L
-					reset_damage: 0b
-					reset_death: 1b
-					reset_logout: 0b
-					shared: 0b
-					timer_enabled: 0b
-					timer_start: "FIRST_PROGRESS"
-				}
-				id: "2011601B13E25378"
-				item: { components: { "ftbquests:missing_item": "create_enchantment_industry:hyper_experience_bottle" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -40.5d
-			y: -1.5d
 		}
 		{
 			dependencies: ["3F7061E2ADC7C638"]
@@ -3748,8 +3690,9 @@
 			id: "10978A5E14B2D855"
 			rewards: [{
 				exclude_from_claim_all: true
-				id: "552412FC341510A9"
-				type: "loot"
+				id: "1CE321FA0A9F2658"
+				table_id: 7135374500415401176L
+				type: "random"
 			}]
 			shape: "rsquare"
 			tasks: [{
@@ -4452,8 +4395,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "01E06B77CA1DEE8F"
-					table_id: 2909246190445092570L
+					id: "23EED7C2F71BF38C"
+					table_id: 777876130791411887L
 					type: "random"
 				}
 			]
